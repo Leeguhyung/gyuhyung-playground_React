@@ -8,6 +8,7 @@ import MusicPickPage from "../pages/MusicPickPage";
 import GusPickPage from "../pages/GusPickPage";
 import "./App.css";
 import { Routes, Route } from "react-router-dom";
+import DdayCounter from "../pages/DdayCounter";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         <Route path="/Diary" element={<DiaryPages />} />
         <Route path="/GuestBookPage" element={<GuestbookPage />} />
         <Route path="/MusicPickPage" element={<MusicPickPage />} />
+        <Route path="/DdayCounter" element={<DdayCounter />} />
       </Routes>
     </div>
   );

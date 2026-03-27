@@ -1,0 +1,202 @@
+.dday-board {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Pretendard", sans-serif;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 24px;
+  padding: 28px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+/* 다크모드 대응 */
+[data-theme="dark"] .glass-card {
+  background: rgba(30, 32, 35, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.badge-862 {
+  background: #3182f6;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.live-indicator {
+  font-size: 10px;
+  color: #f04452;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.live-indicator::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #f04452;
+  border-radius: 50%;
+  margin-right: 5px;
+  animation: blink 1s infinite;
+}
+
+.main-content {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.rank-badge {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.rank-label {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.hobong-label {
+  font-size: 18px;
+  font-weight: 500;
+  color: #8b95a1;
+}
+
+.d-day-text {
+  font-size: 48px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #3182f6, #00d4ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.progress-section {
+  margin-bottom: 25px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #8b95a1;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.percent-number {
+  color: #3182f6;
+}
+
+.progress-track {
+  background: #e5e8eb;
+  height: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #3182f6, #00d4ff);
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bottom-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.03);
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.date-box p {
+  font-size: 9px;
+  color: #b0b8c1;
+  margin: 0 0 4px 0;
+  font-weight: 800;
+}
+
+.date-box span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.separator {
+  width: 1px;
+  height: 20px;
+  background: #d1d6db;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* 기존 CSS에 아래 내용 추가 */
+
+.divider-line {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.05);
+  margin: 20px 0;
+  border-style: dashed;
+}
+
+/* 복학 텍스트 색상 (보라색/핑크 계열로 차별화) */
+.return-text {
+  background: linear-gradient(135deg, #6e8efb, #a777e3) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.return-percent {
+  color: #a777e3 !important;
+}
+
+.return-fill {
+  background: linear-gradient(90deg, #6e8efb, #a777e3) !important;
+}
+
+.return-section {
+  margin-top: 10px;
+}
+
+/* 하단 날짜 박스 3개 대응 */
+.bottom-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+.date-box span {
+  font-size: 11px;
+}

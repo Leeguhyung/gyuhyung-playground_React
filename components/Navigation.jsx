@@ -40,6 +40,15 @@ const Navigation = () => {
       >
         MUSIC PICK
       </Button>
+      
+      <Button
+        className="toss-btn"
+        size="large"
+        type="primary"
+        onClick={() => nav("/DdayCounter")}
+      >
+        D-DAY!
+      </Button>
     </div>
   );
 };

@@ -1,6 +1,7 @@
 import React from "react";
 import { Card, Row, Col, Typography, Tag } from "antd";
 import "./style/IntroPage.css"; // CSS 파일 임포트
+import ProfileImage from "../components/ProfileImage.jsx";
 
 const { Title, Text } = Typography;
 
@@ -12,7 +13,9 @@ const IntroPage = () => {
           {/* 1. 증명사진 영역 */}
           <Col span={24}>
             <div className="profile-img-box">
-              <img src="/myphoto.jpg" alt="이규형" className="profile-img" />
+              <div>
+                <ProfileImage />
+              </div>
             </div>
           </Col>
 
